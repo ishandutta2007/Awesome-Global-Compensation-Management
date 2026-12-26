@@ -27,6 +27,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
 - [🧑‍💻 Open-Source GitHub Projects](#-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⭐ Star History](#-star-history)
 - [⚠️ Disclaimer](#-disclaimer)
 
@@ -111,6 +112,14 @@ The global standalone compensation management software market is estimated at **
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Compensation Management**! If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your People Ops, Total Rewards, and engineering communities
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ## ⭐ Star History
 
