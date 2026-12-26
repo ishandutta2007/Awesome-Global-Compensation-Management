@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Compensation (Deel Compensation Management)](https://www.deel.com/)**  
-
-  Global compensation planning platform spanning 150+ countries with localized salary bands, multi-currency merit review cycles, EU Pay Transparency disclosures, and unified employee/EOR/contractor benchmarking.
-
-
-
-- **[Pave](https://pave.com)**  
-
-  AI-driven real-time compensation intelligence platform aggregating live HRIS and cap-table feeds for market benchmarking, merit cycle workflows, equity modeling, and visual total rewards offer letters.
-
-
-
-- **[Figures](https://figures.hr)**  
-
-  European-focused compensation management and benchmarking platform engineered for EU Pay Transparency Directive readiness, structured salary reviews, budget tracking, and pay-gap remediation.
-
-
-
-- **[Carta Total Compensation](https://carta.com)**  
-
-  Private-market salary and equity benchmarking platform providing quarterly role/level/region market datasets, equity grant forecasting, and total rewards statements for high-growth companies.
-
-
-
-- **[beqom](https://beqom.com)**  
-
-  Enterprise-scale global total compensation suite (PaySuite & PayAnalytics) managing multi-country job architectures, variable bonuses, commissions, long-term incentives, and statistical pay equity across 50+ countries.
-
-
-
-- **[Payscale](https://payscale.com)**  
-
-  Connected compensation data and planning platform blending employer-reported survey datasets with crowdsourced market intelligence, job pricing, and merit cycle automation.
-
-
-
-- **[CompTrak](https://comptrak.com)**  
-
-  Enterprise total compensation management platform streamlining base pay, short-term incentives (STI), long-term equity awards (LTI), and complex global approval hierarchies.
-
-
-
-- **[Decusoft Compose](https://decusoft.com)**  
-
-  Configurable enterprise compensation and variable incentive planning suite automating merit matrices, bonus pool allocations, and role-based audit trails.
-
-
-
-- **[Payfactors (Payscale Ascent)](https://payscale.com)**  
-
-  Analytics-first compensation benchmarking and market pricing platform offering deep peer survey aggregation, salary range modeling, and multi-scenario budget simulations.
-
-
-
-- **[ChartHop](https://charthop.com)**  
-
-  Org-chart-centric people operations and compensation planning platform projecting pay bands, compa-ratios, and reorganization scenarios directly onto visual team hierarchies.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Deel Compensation](https://www.deel.com/)** | Global compensation planning platform spanning 150+ countries with localized salary bands, multi-currency merit review cycles, EU Pay Transparency disclosures, and unified employee/EOR/contractor benchmarking. | $15/worker/month | No free trial or free tier for Compensation; demo required | ~$17.3B valuation (~$1.3B–$1.5B+ ARR) |
+| **[Carta Total Compensation](https://carta.com)** | Private-market salary and equity benchmarking platform providing quarterly role/level/region market datasets, equity grant forecasting, and total rewards statements for high-growth companies. | ~$1,250/year (add-on); core plans from ~$2,800/year | Carta Launch free tier (cap table only, <25 stakeholders, <=$1M raised); no free trial for Total Comp | ~$7.4B+ valuation (private unicorn) |
+| **[Pave](https://pave.com)** | AI-driven real-time compensation intelligence platform aggregating live HRIS and cap-table feeds for market benchmarking, merit cycle workflows, equity modeling, and visual total rewards offer letters. | Custom quote (annual, headcount-based) | Market Data Lite free forever (1–200 employees, requires HRIS/equity data contribution); no free trial for paid modules | ~$1.6B valuation |
+| **[Payscale](https://payscale.com)** | Connected compensation data and planning platform blending employer-reported survey datasets with crowdsourced market intelligence, job pricing, and merit cycle automation. | ~$12,000/year (<500 employees) | No free tier or free trial for employer software (consumer salary lookup is free); demo required | ~$325M+ valuation (PE-backed) |
+| **[Payfactors (Payscale Ascent)](https://payscale.com)** | Analytics-first compensation benchmarking and market pricing platform offering deep peer survey aggregation, salary range modeling, and multi-scenario budget simulations. | ~$4,500–$15,000+/year (est. ~$20/user/month) | No free tier or self-serve free trial; guided demo/sandbox upon request | Part of Payscale (~$325M+ parent valuation) |
+| **[ChartHop](https://charthop.com)** | Org-chart-centric people operations and compensation planning platform projecting pay bands, compa-ratios, and reorganization scenarios directly onto visual team hierarchies. | $2/employee/month (Basic); $6–$20+/employee/month (full) | 14-day free trial on ChartHop Basic; no permanent free tier | ~$260M–$335M valuation (~$25M–$30M ARR) |
+| **[beqom](https://beqom.com)** | Enterprise-scale global total compensation suite (PaySuite & PayAnalytics) managing multi-country job architectures, variable bonuses, commissions, long-term incentives, and statistical pay equity across 50+ countries. | ~$50,000/year (est. enterprise starting config) | No free tier or free trial; custom enterprise demo required | ~$26M total funding (private) |
+| **[Decusoft Compose](https://decusoft.com)** | Configurable enterprise compensation and variable incentive planning suite automating merit matrices, bonus pool allocations, and role-based audit trails. | Custom quote (annual/multi-year + setup fee) | No free tier or free trial; demo required | ~$5M–$25M est. annual revenue (~$6.5M funding) |
+| **[Figures](https://figures.hr)** | European-focused compensation management and benchmarking platform engineered for EU Pay Transparency Directive readiness, structured salary reviews, budget tracking, and pay-gap remediation. | ~$1,700/year (min); ~$4,300/year avg | No free tier or free trial; demo required | ~$6.9M seed funding (private scale-up) |
+| **[CompTrak](https://comptrak.com)** | Enterprise total compensation management platform streamlining base pay, short-term incentives (STI), long-term equity awards (LTI), and complex global approval hierarchies. | ~$500/month (est. baseline) | No free tier or free trial; demo required | Acquired by HRsoft (2023; undisclosed) |
 
 
 
