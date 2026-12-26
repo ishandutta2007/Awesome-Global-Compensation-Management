@@ -1,46 +1,40 @@
-# Awesome-Global-Compensation-Management
+![Awesome Global Compensation Management Banner](assets/banner.svg)
 
-## Top Global Compensation Management Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Compensation-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compensation-Management?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Compensation-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome Global Compensation Management
 
+## 🚀 Top Global Compensation Management Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Global Salary Benchmarking, Merit & Bonus Cycles, Equity Modeling, Pay Equity & Total Rewards*  
-
-**Last updated: December 2026**
-
-
+**Curated List of SaaS Products & Open-Source GitHub Projects for Global Compensation, Salary Benchmarking, Merit Cycles, Equity Modeling, Pay Equity & Total Rewards**  
+*Last updated: December 2026*
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Global Compensation Management**. These tools centralize multi-currency salary bands, automate merit and variable bonus cycles, model employee stock options/RSU grants, run statistical pay equity audits (EU Pay Transparency Directive, US state pay laws), and deliver interactive total rewards statements.
 
+**Examples** include Deel Compensation, Pave, Figures, Carta Total Compensation, beqom, Payscale, CompTrak, Decusoft Compose, Payfactors, and ChartHop (the category leaders). 
 
-
-**Examples** include Deel Compensation (Deel Compensation Management), Pave, Figures, Carta Total Compensation, beqom, Payscale, CompTrak, Decusoft Compose, Payfactors, and ChartHop (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted compensation engines, salary structure management, regression-based pay equity auditing, open salary calculators, and public wage benchmarking pipelines — ideal for People Ops leaders, total rewards analysts, finance teams, and developers building transparent, vendor-lock-in-free compensation platforms.
-
-
+**Open-source emphasis**: This section is expanded with active projects for self-hosted compensation engines, salary structure management, regression-based pay equity auditing, open salary calculators, and public wage benchmarking pipelines — ideal for People Ops leaders, total rewards analysts, finance teams, and developers building transparent, vendor-lock-in-free compensation platforms.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🧑‍💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#-disclaimer)
 
+## 📊 Sector Overview & Market Dynamics
 
-## Table of Contents
+The global standalone compensation management software market is estimated at **~$5.17 billion in 2026** (within a broader **~$30.39 billion** payroll and compensation suite market), driven by cloud SaaS adoption and global pay transparency mandates. The sector is **moderately fragmented with a consolidated enterprise core**: legacy HCM giants (Workday, SAP SuccessFactors, Oracle, ADP) dominate large enterprise suites, while a vibrant, fragmented layer of specialized point solutions (Pave, Carta, Figures, beqom) captures market share in real-time benchmarking, equity modeling, and pay equity compliance.
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,136 +51,71 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🧑‍💻 Open-Source GitHub Projects
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Modern, enterprise-ready open-source data exploration and visualization platform used for building self-hosted compa-ratio dashboards, merit budget burn-down charts, and multi-country total rewards analytics.
 
-
-- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)**  
-
-  Full-featured open-source HR and payroll suite supporting configurable multi-component salary structures, appraisal-linked merit cycles, tax slabs, retention bonuses, and multi-currency payouts.
-
-
-
-- **[Horilla HR](https://github.com/horilla/horilla-hr)**  
-
-  Free, open-source Python/Django HR platform featuring customizable employee compensation contracts, allowance/deduction rules, performance appraisal tie-ins, and automated payslip generation.
-
-
-
-- **[Odoo Community Edition (HR & Payroll)](https://github.com)**  
-
+- **[Odoo Community Edition (HR & Payroll)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite providing employee contract compensation tracking, salary rules, appraisal workflows, and total cost-to-company reporting.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Open-source business intelligence tool ideal for creating self-hosted compensation benchmarking dashboards, pay-band distribution views, and executive total rewards reports.
 
-
-- **[OrangeHRM](https://github.com)**  
-
-  Established open-source HRIS offering structured pay grades, job titles, currency-specific salary components, and performance review linkages.
-
-
-
-- **[Payroll Engine (`PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)**  
-
-  Open-source, regulation-driven multi-country and multi-tenant compensation and payroll calculation framework separating configurable business rules from core application code.
-
-
-
-- **[PaySQL (`SalaryManagementSystem`)](https://github.com/nowshad7/SalaryManagementSystem)**  
-
-  Database-native, modular open-source salary and compensation engine built on Oracle PL/SQL and ORDS with config-driven earnings/deductions and full pay-run lifecycle states.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Modular open-source accounting and payroll platform supporting automated salary calculations, contractor disbursements, and multi-currency expense/compensation ledgers.
-
-
-
-- **[Gender Pay Equity Analysis Tool (`pay-equity-tool`)](https://github.com/Divyansh-dev12/pay-equity-tool)**  
-
-  Full-stack FastAPI and React pay equity auditing platform implementing Oaxaca wage decomposition regression models, median benchmarking, and exportable compliance reports.
-
-
-
-- **[CeleryBand](https://github.com)**  
-
-  Open-source internal salary transparency platform enabling employees to anonymously submit, visualize, and compare salary bands and percentile distributions across roles.
-
-
-
-- **[Compflow](https://github.com)**  
-
-  Open-source compensation workflow engine focused on salary band governance, manager approval cycles, and pay equity analytics for EU Pay Transparency compliance.
-
-
-
-- **[Comparator (Offer & Equity Evaluator)](https://github.com)**  
-
-  Client-side open-source tech offer evaluator and startup equity calculator modeling stock option grant dilution, strike prices, valuation scenarios, and total rewards packages.
-
-
-
-- **[The Open Guide to Equity Compensation (`og-equity-compensation`)](https://github.com/jlevy/og-equity-compensation)**  
-
-  Comprehensive community-maintained reference and open framework covering ISOs, NSOs, RSUs, 83(b) elections, AMT tax modeling, and equity grant negotiation.
-
-
-
-- **[Open Salaries (`open-salaries`)](https://github.com)**  
-
-  Curated open-source repository of transparent compensation companies, formula-driven pay matrices, location-factor calculators, and unbiased leveling guides.
-
-
-
-- **[Comp Pulse](https://github.com)**  
-
-  Open-source Python and Streamlit compensation analytics dashboard tracking directional market salary band drift from public job postings and pay disclosures.
-
-
-
-- **[MERN Employee Salary Management](https://github.com/bluedone/mern-employee-salary-management)**  
-
-  Full-stack open-source salary administration web application built with MySQL, Express, React, and Node.js for managing employee pay records and disbursements.
-
-
-
-- **[ERPNext](https://github.com)**  
-
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Enterprise open-source ERP integrating multi-entity global compensation structures, general ledger cost-center allocation, and multi-currency financial reporting.
 
+- **[The Open Guide to Equity Compensation (`og-equity-compensation`)](https://github.com/jlevy/og-equity-compensation)** [![GitHub stars](https://img.shields.io/github/stars/jlevy/og-equity-compensation?style=social&color=white)](https://github.com/jlevy/og-equity-compensation/stargazers)  
+  Comprehensive community-maintained reference and open framework covering ISOs, NSOs, RSUs, 83(b) elections, AMT tax modeling, and equity grant negotiation.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Modular open-source accounting and payroll platform supporting automated salary calculations, contractor disbursements, and multi-currency expense/compensation ledgers.
 
-- **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)**  
-
+- **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)** [![GitHub stars](https://img.shields.io/github/stars/wealthfolio/wealthfolio?style=social&color=white)](https://github.com/wealthfolio/wealthfolio/stargazers)  
   Local-first, open-source portfolio and equity tracker useful for modeling vested stock holdings, total net worth, and long-term incentive performance simulations.
 
+- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Full-featured open-source HR and payroll suite supporting configurable multi-component salary structures, appraisal-linked merit cycles, tax slabs, retention bonuses, and multi-currency payouts.
 
+- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Free, open-source Python/Django HR platform featuring customizable employee compensation contracts, allowance/deduction rules, performance appraisal tie-ins, and automated payslip generation.
 
-### Additional Strong Open-Source Options
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Established open-source HRIS offering structured pay grades, job titles, currency-specific salary components, and performance review linkages.
 
+- **[Payroll Engine (`PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+  Open-source, regulation-driven multi-country and multi-tenant compensation and payroll calculation framework separating configurable business rules from core application code.
 
+- **[Open Salaries (`open-salaries`)](https://github.com/sizovs/open-salaries)** [![GitHub stars](https://img.shields.io/github/stars/sizovs/open-salaries?style=social&color=white)](https://github.com/sizovs/open-salaries/stargazers)  
+  Curated open-source repository of transparent compensation companies, formula-driven pay matrices, location-factor calculators, and unbiased leveling guides.
 
-- **[Levels.fyi & Public Pay Disclosure Scrapers](https://github.com)** for extracting and normalizing publicly available tech compensation bands and role leveling data.
+- **[PaySQL (`SalaryManagementSystem`)](https://github.com/nowshad7/SalaryManagementSystem)** [![GitHub stars](https://img.shields.io/github/stars/nowshad7/SalaryManagementSystem?style=social&color=white)](https://github.com/nowshad7/SalaryManagementSystem/stargazers)  
+  Database-native, modular open-source salary and compensation engine built on Oracle PL/SQL and ORDS with config-driven earnings/deductions and full pay-run lifecycle states.
 
-- **[DOL H-1B LCA & BLS OEWS Wage Pipelines](https://github.com)** for ingesting U.S. Department of Labor prevailing wage disclosures and Bureau of Labor Statistics occupational salary datasets.
+- **[MERN Employee Salary Management](https://github.com/bluedone/mern-employee-salary-management)** [![GitHub stars](https://img.shields.io/github/stars/bluedone/mern-employee-salary-management?style=social&color=white)](https://github.com/bluedone/mern-employee-salary-management/stargazers)  
+  Full-stack open-source salary administration web application built with MySQL, Express, React, and Node.js for managing employee pay records and disbursements.
 
-- **[Formula-Based Open Salary Calculators](https://github.com)** implementing transparent, algorithmic compensation formulas modeled after Buffer and GitLab total rewards matrices.
+- **[Gender Pay Equity Analysis Tool (`pay-equity-tool`)](https://github.com/Divyansh-dev12/pay-equity-tool)** [![GitHub stars](https://img.shields.io/github/stars/Divyansh-dev12/pay-equity-tool?style=social&color=white)](https://github.com/Divyansh-dev12/pay-equity-tool/stargazers)  
+  Full-stack FastAPI and React pay equity auditing platform implementing Oaxaca wage decomposition regression models, median benchmarking, and exportable compliance reports.
 
-- **[Metabase & Apache Superset](https://github.com)** for building self-hosted compa-ratio dashboards, merit budget burn-down charts, and multi-country total rewards analytics.
+### 🛠️ Additional Open-Source Building Blocks
 
-- Many community **Python (`statsmodels` / `scikit-learn`) Oaxaca-Blinder decomposition notebooks** and **Monte Carlo startup equity simulators** for statistical pay-gap auditing.
+- **Levels.fyi & Public Pay Disclosure Scrapers** for extracting and normalizing publicly available tech compensation bands and role leveling data.
+- **DOL H-1B LCA & BLS OEWS Wage Pipelines** for ingesting U.S. Department of Labor prevailing wage disclosures and Bureau of Labor Statistics occupational salary datasets.
+- **Formula-Based Open Salary Calculators** implementing transparent, algorithmic compensation formulas modeled after Buffer and GitLab total rewards matrices.
+- **Python (`statsmodels` / `scikit-learn`) Oaxaca-Blinder decomposition notebooks** and **Monte Carlo startup equity simulators** for statistical pay-gap auditing.
 
+**Frameworks for building custom systems**: Combine **Frappe HR** or **PayrollEngine** (core salary structures & multi-country rules) with **pay-equity-tool** (Oaxaca regression pay-gap auditing), **Open Salaries** (transparent leveling & pay bands), and **Metabase / Apache Superset** for a complete, auditable open-source global compensation management platform.
 
-
-**Frameworks for building custom systems**: Combine **Frappe HR** or **PayrollEngine** (core salary structures & multi-country rules) with **pay-equity-tool** (Oaxaca regression pay-gap auditing), **CeleryBand / Open Salaries** (transparent leveling & pay bands), and **Metabase** for a complete, auditable open-source global compensation management platform.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Compensation-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Compensation-Management&type=date&legend=top-left)
+
+## ⚠️ Disclaimer
+
+This repository is for informational purposes only. Pricing, valuations, and open-source metrics are subject to change; please verify directly with the respective vendors or repositories.
