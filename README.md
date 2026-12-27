@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Compensation-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compensation-Management?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Compensation-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Compensation-Management?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-Compensation-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -54,49 +54,49 @@ The global standalone compensation management software market is estimated at **
 
 ## 🧑‍💻 Open-Source GitHub Projects
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern, enterprise-ready open-source data exploration and visualization platform used for building self-hosted compa-ratio dashboards, merit budget burn-down charts, and multi-country total rewards analytics.
 
-- **[Odoo Community Edition (HR & Payroll)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (HR & Payroll)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite providing employee contract compensation tracking, salary rules, appraisal workflows, and total cost-to-company reporting.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence tool ideal for creating self-hosted compensation benchmarking dashboards, pay-band distribution views, and executive total rewards reports.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Enterprise open-source ERP integrating multi-entity global compensation structures, general ledger cost-center allocation, and multi-currency financial reporting.
 
-- **[The Open Guide to Equity Compensation (`og-equity-compensation`)](https://github.com/jlevy/og-equity-compensation)** [![GitHub stars](https://img.shields.io/github/stars/jlevy/og-equity-compensation?style=social&color=white)](https://github.com/jlevy/og-equity-compensation/stargazers)  
+- **[The Open Guide to Equity Compensation (`og-equity-compensation`)](https://github.com/jlevy/og-equity-compensation)** [![GitHub_Stars](https://img.shields.io/github/stars/jlevy/og-equity-compensation?style=social&color=white)](https://github.com/jlevy/og-equity-compensation/stargazers)  
   Comprehensive community-maintained reference and open framework covering ISOs, NSOs, RSUs, 83(b) elections, AMT tax modeling, and equity grant negotiation.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Modular open-source accounting and payroll platform supporting automated salary calculations, contractor disbursements, and multi-currency expense/compensation ledgers.
 
-- **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)** [![GitHub stars](https://img.shields.io/github/stars/wealthfolio/wealthfolio?style=social&color=white)](https://github.com/wealthfolio/wealthfolio/stargazers)  
+- **[Wealthfolio](https://github.com/wealthfolio/wealthfolio)** [![GitHub_Stars](https://img.shields.io/github/stars/wealthfolio/wealthfolio?style=social&color=white)](https://github.com/wealthfolio/wealthfolio/stargazers)  
   Local-first, open-source portfolio and equity tracker useful for modeling vested stock holdings, total net worth, and long-term incentive performance simulations.
 
-- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR and payroll suite supporting configurable multi-component salary structures, appraisal-linked merit cycles, tax slabs, retention bonuses, and multi-currency payouts.
 
-- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Free, open-source Python/Django HR platform featuring customizable employee compensation contracts, allowance/deduction rules, performance appraisal tie-ins, and automated payslip generation.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRIS offering structured pay grades, job titles, currency-specific salary components, and performance review linkages.
 
-- **[Payroll Engine (`PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[Payroll Engine (`PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   Open-source, regulation-driven multi-country and multi-tenant compensation and payroll calculation framework separating configurable business rules from core application code.
 
-- **[Open Salaries (`open-salaries`)](https://github.com/sizovs/open-salaries)** [![GitHub stars](https://img.shields.io/github/stars/sizovs/open-salaries?style=social&color=white)](https://github.com/sizovs/open-salaries/stargazers)  
+- **[Open Salaries (`open-salaries`)](https://github.com/sizovs/open-salaries)** [![GitHub_Stars](https://img.shields.io/github/stars/sizovs/open-salaries?style=social&color=white)](https://github.com/sizovs/open-salaries/stargazers)  
   Curated open-source repository of transparent compensation companies, formula-driven pay matrices, location-factor calculators, and unbiased leveling guides.
 
-- **[PaySQL (`SalaryManagementSystem`)](https://github.com/nowshad7/SalaryManagementSystem)** [![GitHub stars](https://img.shields.io/github/stars/nowshad7/SalaryManagementSystem?style=social&color=white)](https://github.com/nowshad7/SalaryManagementSystem/stargazers)  
+- **[PaySQL (`SalaryManagementSystem`)](https://github.com/nowshad7/SalaryManagementSystem)** [![GitHub_Stars](https://img.shields.io/github/stars/nowshad7/SalaryManagementSystem?style=social&color=white)](https://github.com/nowshad7/SalaryManagementSystem/stargazers)  
   Database-native, modular open-source salary and compensation engine built on Oracle PL/SQL and ORDS with config-driven earnings/deductions and full pay-run lifecycle states.
 
-- **[MERN Employee Salary Management](https://github.com/bluedone/mern-employee-salary-management)** [![GitHub stars](https://img.shields.io/github/stars/bluedone/mern-employee-salary-management?style=social&color=white)](https://github.com/bluedone/mern-employee-salary-management/stargazers)  
+- **[MERN Employee Salary Management](https://github.com/bluedone/mern-employee-salary-management)** [![GitHub_Stars](https://img.shields.io/github/stars/bluedone/mern-employee-salary-management?style=social&color=white)](https://github.com/bluedone/mern-employee-salary-management/stargazers)  
   Full-stack open-source salary administration web application built with MySQL, Express, React, and Node.js for managing employee pay records and disbursements.
 
-- **[Gender Pay Equity Analysis Tool (`pay-equity-tool`)](https://github.com/Divyansh-dev12/pay-equity-tool)** [![GitHub stars](https://img.shields.io/github/stars/Divyansh-dev12/pay-equity-tool?style=social&color=white)](https://github.com/Divyansh-dev12/pay-equity-tool/stargazers)  
+- **[Gender Pay Equity Analysis Tool (`pay-equity-tool`)](https://github.com/Divyansh-dev12/pay-equity-tool)** [![GitHub_Stars](https://img.shields.io/github/stars/Divyansh-dev12/pay-equity-tool?style=social&color=white)](https://github.com/Divyansh-dev12/pay-equity-tool/stargazers)  
   Full-stack FastAPI and React pay equity auditing platform implementing Oaxaca wage decomposition regression models, median benchmarking, and exportable compliance reports.
 
 ### 🛠️ Additional Open-Source Building Blocks
